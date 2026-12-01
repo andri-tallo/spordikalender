@@ -231,7 +231,9 @@ def local_events(path: pathlib.Path, stamp: str) -> list[list[str]]:
         ev.append(f"SUMMARY:{esc(e['title'])}")
         if e.get("location"):
             ev.append(f"LOCATION:{esc(e['location'])}")
-        desc = "\n".join(x for x in (e.get("note"), f"Allikas: {data.get('source', '')}") if x)
+        if e.get("url"):
+            ev.append(f"URL:{e['url']}")
+        desc = "\n".join(x for x in (e.get("note"), e.get("url"), f"Allikas: {data.get('source', '')}") if x)
         ev.append(f"DESCRIPTION:{esc(desc)}")
         ev.append("END:VEVENT")
         out.append(ev)

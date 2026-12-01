@@ -1,0 +1,11 @@
+{
+ "name": "Poks",
+ "source": "Netflix, Seat Unique (ametlik hospitality-partner), SI. Ringiletulek kinnitamata, eeldatavalt ~01:00 UK aja järgi.",
+ "events": [
+  {"start": "2026-12-12 01:00", "tz": "Europe/London", "minutes": 60,
+   "title": "🥊 Tyson Fury – Anthony Joshua",
+   "location": "Principality Stadium, Cardiff",
+   "url": "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix",
+   "note": "Otse Netflixis. Aeg on peamatši eeldatav ringiletulek; täpset aega pole veel avaldatud. Õhtu algab Cardiffis reedel 11.12."}
+ ]
+}
